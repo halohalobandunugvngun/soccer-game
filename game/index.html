@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derby Under Lights — a soccer game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="scoreboard">
+    <span class="team home-team">EMBER ROVERS</span>
+    <span class="score"><b id="home-score">0</b> — <b id="away-score">0</b></span>
+    <span class="team away-team">TIDE UNITED</span>
+    <span class="match-clock">⏱ <b id="match-clock">03:00</b></span>
+  </div>
+
+  <div id="stamina-wrap">
+    <span class="stamina-label">SPRINT</span>
+    <div class="bar"><div id="stamina-bar" class="fill"></div></div>
+  </div>
+
+  <div id="banner" class="hidden"></div>
+
+  <div id="title-screen" class="overlay">
+    <h1>DERBY UNDER LIGHTS</h1>
+    <p class="tagline">Ember Rovers vs Tide United. Three minutes. One floodlit pitch.</p>
+    <p class="brief">You are the ringed Rover. Pass your way up the pitch, sprint when the gap opens,
+      and shoot when the keeper blinks. The crowd is watching — give them a goal to jump for.</p>
+    <div class="controls">
+      <span><b>Arrows / WASD</b> move</span>
+      <span><b>Shift</b> sprint</span>
+      <span><b>Space</b> pass</span>
+      <span><b>Enter</b> shoot</span>
+      <span><b>Click</b> a teammate to pass to them</span>
+    </div>
+    <button id="start-btn">KICK OFF</button>
+  </div>
+
+  <div id="end-screen" class="overlay hidden">
+    <h1 id="end-title">FULL TIME</h1>
+    <div id="end-stats"></div>
+    <button id="again-btn">PLAY AGAIN</button>
+  </div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
